@@ -10,6 +10,14 @@ Requires WordPress 6.8 or later and PHP 8.0 or later.
 2. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**.
 3. Choose the ZIP, select **Install Now**, then **Activate Plugin**.
 
+## Updates from GitHub
+
+If you installed a version earlier than 1.3.0, upload the latest release ZIP once and choose **Replace current with uploaded**. Keep the plugin active so it can check GitHub during WordPress update checks.
+
+Go to **Dashboard → Updates → Check again** to request a fresh check. When a newer stable release is available, select **Update now** under **Plugins → Installed Plugins**. To let WordPress install future releases automatically, select **Enable auto-updates** for this plugin.
+
+No GitHub token is required. The server needs outbound HTTPS access to the GitHub API and release downloads. Only the versioned WordPress ZIP attached to a stable release is eligible.
+
 ## Display the manual URL
 
 Add a **Shortcode** block to a page or post, paste the following shortcode and publish.
