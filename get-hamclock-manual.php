@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: Get Hamclock Manual
- * Plugin URI: https://github.com/G1FEF/wp-plugin-get-hamclock-manual-link
+ * Plugin URI: https://github.com/G1FEF/ohb-get-hamclock-manual
  * Description: Provides a shortcode that displays the latest HamClock manual PDF URL.
- * Version: 1.2.3
+ * Version: 1.2.4
  * Author: G1FEF
  * License: GPLv2+
  * 
