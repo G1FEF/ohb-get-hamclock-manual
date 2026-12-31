@@ -1,4 +1,4 @@
-# Get HamClock Manual
+# OHB Get HamClock Manual
 
 Use a WordPress shortcode to display the URL of the HamClock User Guide PDF. The URL updates as new matching HamClock versions appear on GitHub.
 
