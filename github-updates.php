@@ -12,6 +12,19 @@ return static function ( $main_file ) {
     $repo = 'G1FEF/ohb-' . $slug;
     $home = 'https://github.com/' . $repo;
 
+    // Keep the native toggle available even when a failed check leaves no
+    // cached release. This declares support without enabling updates or
+    // supplying a download URL.
+    add_filter(
+        'all_plugins',
+        static function ( $plugins ) use ( $file, $home ) {
+            if ( $home === ( $plugins[ $file ]['UpdateURI'] ?? null ) ) {
+                $plugins[ $file ]['update-supported'] = true;
+            }
+            return $plugins;
+        }
+    );
+
     // WordPress schedules checks, compares versions and caches the result.
     add_filter(
         'update_plugins_github.com',
